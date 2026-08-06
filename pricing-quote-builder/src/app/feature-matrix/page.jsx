@@ -5,8 +5,8 @@ import { getProducts } from "../../services/productService";
 import { getTiers } from "../../services/tierService";
 import { getFeatures } from "../../services/featureService";
  import { saveFeatureMatrix } from "../../services/featureMatrixService";
-import ProductSelector from "../../components/FeatureMatrix/ProductSelector";
-import FeatureMatrixTable from "../../components/FeatureMatrix/FeatureMatrixTable";
+import ProductSelector from "../../components/featureMatrix/ProductSelector";
+import FeatureMatrixTable from "../../components/featureMatrix/FeatureMatrixTable";
 import {
   getFeatureMatrix
 } from "../../services/featureMatrixService";
